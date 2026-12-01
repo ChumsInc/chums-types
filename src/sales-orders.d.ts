@@ -158,8 +158,9 @@ export interface OpenOrderStatusCode {
 }
 
 export interface StatusHistory {
-    StatusCode: string;
-    User: string;
+    statusCode: string;
+    user: string;
+    notes?: string|null;
     timestamp: string;
 }
 
@@ -171,7 +172,7 @@ export interface SalesOrderStatus {
     Notes: string|null;
     User: string|null;
     StatusType?: string|null;
-    StatusHistory?: StatusHistory[]|null;
+    statusHistory?: StatusHistory[]|null;
     timestamp: string|null;
 }
 
@@ -191,7 +192,7 @@ export interface SalesOrderWithStatus extends Pick<SalesOrderHeader, 'ARDivision
     isB2B: boolean;
     isWebsite: boolean;
     CustomerName: string;
-    status: SalesOrderStatus|null;
+    status: Omit<SalesOrderStatus, 'id'>|null;
     lineComments: string[];
 }
 
