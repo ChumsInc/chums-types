@@ -21,7 +21,6 @@
   "homepage": "https://github.com/ChumsInc/chums-types#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@tsconfig/node20": "^20.1.8",
     "auto-changelog": "^2.4.0",
     "eslint": "^10.0.1",
     "globals": "^17.3.0",
@@ -86,5 +85,9 @@
     "shopify-graphql/**/*.d.ts",
     "package.json",
     "CHANGELOG.md"
-  ]
+  ],
+  "dependencies": {
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.11"
+  }
 }
